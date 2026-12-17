@@ -67,6 +67,7 @@ public:
 	Poppler::Page::Rotation getCurrentRotation();
 	bool getSuccess();
 	bool getAllSearchResults(int direction, std::string phrase, int tabNum);
+	void setRerender(bool rerender);
 	void updateParentWindow(QWidget* parent);
 	int refreshEngine();
 	void rerenderAllPages();

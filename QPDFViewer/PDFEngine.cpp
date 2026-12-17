@@ -534,6 +534,8 @@ bool PDFEngine::getAllSearchResults(int direction, std::string phrase, int tabNu
 	else return false;
 }
 
+void PDFEngine::setRerender(bool rerender) { this->rerender = rerender;  }
+
 void PDFEngine::updateParentWindow(QWidget* parent) 
 { 
 	this->parentWindow = parent; 

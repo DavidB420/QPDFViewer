@@ -40,6 +40,8 @@ TabScrollArea::TabScrollArea(QWidget* parent)
 
     connect(horizontalScrollBar(), &QScrollBar::valueChanged,
         this, &TabScrollArea::onHorizontalScrollChanged);
+    connect(verticalScrollBar(), &QScrollBar::valueChanged,
+        this, &TabScrollArea::onVerticalScrollChanged);
 }
 
 TabScrollArea::~TabScrollArea()
@@ -104,8 +106,6 @@ void TabScrollArea::setDocumentHeight(unsigned long documentHeight, bool recalcu
         if (dying) return;
     }
     verticalScrollValue = verticalScrollBar()->value();
-    connect(verticalScrollBar(), &QScrollBar::valueChanged,
-        this, &TabScrollArea::onVerticalScrollChanged);
 }
 
 
