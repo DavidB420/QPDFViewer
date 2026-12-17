@@ -146,6 +146,7 @@ void TabItem::refreshTab()
 		if (engine->refreshEngine() > 0) {
 			engine->rerenderAllPages();
 			updateScrollArea();
+			engine->setRerender(false);
 		}
 	}
 }
